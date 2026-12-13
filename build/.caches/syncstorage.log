@@ -1,0 +1,406 @@
+2026/12/10 19:31:40 TestRunId set from command line: 0af0969d-eade-4a0a-a465-a6988f1b0346
+2026/12/10 19:31:40 Port set from command line: 49152
+2026/12/10 19:31:40 BaseURL set from command line: https://team-hh49.testit.software
+2026/12/10 19:31:40 PrivateToken set from command line: [HIDDEN]
+2026/12/10 19:31:40 writeLog: New core-service initialized
+2026/12/10 19:31:40 writeLog: New testRunContext initialized for 0af0969d-eade-4a0a-a465-a6988f1b0346
+2026/12/10 19:31:40 writeLog: New sync-storage initialized
+2026/12/10 19:31:40 ...starting on :49152
+2026/12/10 19:31:43 Register request received
+2026/12/10 19:31:43 Request body: {"pid": "worker-19408-1796920291", "testRunId": "0af0969d-eade-4a0a-a465-a6988f1b0346", "baseUrl": "https://team-hh49.testit.software", "privateToken": "YzN4TkRyd2JOZTJCUDFUMlVk"}
+2026/12/10 19:31:43 Before registering
+2026/12/10 19:31:43 writeLog: Current master pid: 
+2026/12/10 19:31:43 writeLog: Set current pid as master for TestRunId: worker-19408-1796920291 : 0af0969d-eade-4a0a-a465-a6988f1b0346
+2026/12/10 19:31:43 Worker worker-19408-1796920291 registered, isMaster: true
+2026/12/10 19:31:43 Keep-alive for worker worker-19408-1796920291, testRunId 0af0969d-eade-4a0a-a465-a6988f1b0346
+2026/12/10 19:31:43 Set worker status request received
+2026/12/10 19:31:43 writeLog: Update worker status for 0af0969d-eade-4a0a-a465-a6988f1b0346 worker-19408-1796920291 in_progress
+2026/12/10 19:31:45 writeLog: Connected Workers: 1
+2026/12/10 19:31:45 writeLog: Current worker status: in_progress
+2026/12/10 19:31:50 writeLog: Connected Workers: 1
+2026/12/10 19:31:50 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:31:50 writeLog: Current worker status: in_progress
+2026/12/10 19:31:50 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 1
+2026/12/10 19:31:55 writeLog: Connected Workers: 1
+2026/12/10 19:31:55 writeLog: Current worker status: in_progress
+2026/12/10 19:31:57 writeLog: SetInProgressTestResult: 0af0969d-eade-4a0a-a465-a6988f1b0346
+2026/12/10 19:32:00 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:32:00 writeLog: Connected Workers: 1
+2026/12/10 19:32:00 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 2
+2026/12/10 19:32:00 writeLog: Current worker status: in_progress
+2026/12/10 19:32:05 writeLog: Connected Workers: 1
+2026/12/10 19:32:05 writeLog: Current worker status: in_progress
+2026/12/10 19:32:10 writeLog: Connected Workers: 1
+2026/12/10 19:32:10 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:32:10 writeLog: Current worker status: in_progress
+2026/12/10 19:32:10 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 3
+2026/12/10 19:32:15 writeLog: Connected Workers: 1
+2026/12/10 19:32:15 writeLog: Current worker status: in_progress
+2026/12/10 19:32:20 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:32:20 writeLog: Connected Workers: 1
+2026/12/10 19:32:20 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 4
+2026/12/10 19:32:20 writeLog: Current worker status: in_progress
+2026/12/10 19:32:25 writeLog: Connected Workers: 1
+2026/12/10 19:32:25 writeLog: Current worker status: in_progress
+2026/12/10 19:32:30 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:32:30 writeLog: Connected Workers: 1
+2026/12/10 19:32:30 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 5
+2026/12/10 19:32:30 writeLog: Current worker status: in_progress
+2026/12/10 19:32:35 writeLog: Connected Workers: 1
+2026/12/10 19:32:35 writeLog: Current worker status: in_progress
+2026/12/10 19:32:40 writeLog: Connected Workers: 1
+2026/12/10 19:32:40 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:32:40 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 6
+2026/12/10 19:32:40 writeLog: Current worker status: in_progress
+2026/12/10 19:32:45 writeLog: Connected Workers: 1
+2026/12/10 19:32:45 writeLog: Current worker status: in_progress
+2026/12/10 19:32:50 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:32:50 writeLog: Connected Workers: 1
+2026/12/10 19:32:50 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 7
+2026/12/10 19:32:50 writeLog: Current worker status: in_progress
+2026/12/10 19:32:55 writeLog: Connected Workers: 1
+2026/12/10 19:32:55 writeLog: Current worker status: in_progress
+2026/12/10 19:33:00 writeLog: Connected Workers: 1
+2026/12/10 19:33:00 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:33:00 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 8
+2026/12/10 19:33:00 writeLog: Current worker status: in_progress
+2026/12/10 19:33:05 writeLog: Connected Workers: 1
+2026/12/10 19:33:05 writeLog: Current worker status: in_progress
+2026/12/10 19:33:10 writeLog: Connected Workers: 1
+2026/12/10 19:33:10 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:33:10 writeLog: Current worker status: in_progress
+2026/12/10 19:33:10 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 9
+2026/12/10 19:33:15 writeLog: Connected Workers: 1
+2026/12/10 19:33:15 writeLog: Current worker status: in_progress
+2026/12/10 19:33:20 writeLog: Connected Workers: 1
+2026/12/10 19:33:20 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:33:20 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 10
+2026/12/10 19:33:20 writeLog: Current worker status: in_progress
+2026/12/10 19:33:25 writeLog: Connected Workers: 1
+2026/12/10 19:33:25 writeLog: Current worker status: in_progress
+2026/12/10 19:33:30 writeLog: Connected Workers: 1
+2026/12/10 19:33:30 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:33:30 writeLog: Current worker status: in_progress
+2026/12/10 19:33:30 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 11
+2026/12/10 19:33:35 writeLog: Connected Workers: 1
+2026/12/10 19:33:35 writeLog: Current worker status: in_progress
+2026/12/10 19:33:40 writeLog: Connected Workers: 1
+2026/12/10 19:33:40 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:33:40 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 12
+2026/12/10 19:33:40 writeLog: Current worker status: in_progress
+2026/12/10 19:33:45 writeLog: Connected Workers: 1
+2026/12/10 19:33:45 writeLog: Current worker status: in_progress
+2026/12/10 19:33:50 writeLog: Connected Workers: 1
+2026/12/10 19:33:50 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:33:50 writeLog: Current worker status: in_progress
+2026/12/10 19:33:50 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 13
+2026/12/10 19:33:55 writeLog: Connected Workers: 1
+2026/12/10 19:33:55 writeLog: Current worker status: in_progress
+2026/12/10 19:34:00 writeLog: Connected Workers: 1
+2026/12/10 19:34:00 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:34:00 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 14
+2026/12/10 19:34:00 writeLog: Current worker status: in_progress
+2026/12/10 19:34:05 writeLog: Connected Workers: 1
+2026/12/10 19:34:05 writeLog: Current worker status: in_progress
+2026/12/10 19:34:10 writeLog: Connected Workers: 1
+2026/12/10 19:34:10 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:34:10 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 15
+2026/12/10 19:34:10 writeLog: Current worker status: in_progress
+2026/12/10 19:34:15 writeLog: Connected Workers: 1
+2026/12/10 19:34:15 writeLog: Current worker status: in_progress
+2026/12/10 19:34:20 writeLog: Connected Workers: 1
+2026/12/10 19:34:20 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:34:20 writeLog: Current worker status: in_progress
+2026/12/10 19:34:20 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 16
+2026/12/10 19:34:25 writeLog: Connected Workers: 1
+2026/12/10 19:34:25 writeLog: Current worker status: in_progress
+2026/12/10 19:34:30 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:34:30 writeLog: Connected Workers: 1
+2026/12/10 19:34:30 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 17
+2026/12/10 19:34:30 writeLog: Current worker status: in_progress
+2026/12/10 19:34:35 writeLog: Connected Workers: 1
+2026/12/10 19:34:35 writeLog: Current worker status: in_progress
+2026/12/10 19:34:40 writeLog: Connected Workers: 1
+2026/12/10 19:34:40 writeLog: cleanup finished, active Workers: 1
+2026/12/10 19:34:40 writeLog: Current worker status: in_progress
+2026/12/10 19:34:40 writeLog: in_progress consecutive checks for worker worker-19408-1796920291: 18
+2026/12/10 19:34:45 writeLog: Connected Workers: 1
+2026/12/10 19:34:45 writeLog: Current worker status: in_progress
+2026/12/10 19:34:50 writeLog: Connected Workers: 1
+2026/12/10 19:34:50 writeLog: Orphan master removed (stale heartbeat): worker-19408-1796920291 0af0969d-eade-4a0a-a465-a6988f1b0346
+2026/12/10 19:34:50 writeLog: 0 Workers!
+2026/12/10 19:34:50 Orphan master worker-19408-1796920291 removed from TestRunId 0af0969d-eade-4a0a-a465-a6988f1b0346 (status=in_progress, heartbeat age=3m7.3785189s)
+2026/12/10 19:34:50 writeLog: cleanup finished, active Workers: 0
+2026/12/10 19:34:50 writeLog: No active Workers, initiating shutdown
+2026/12/10 19:34:50 No active Workers, shutting down...
+2026/12/10 19:34:50 Shutdown initiated: no active workers
+2026/12/10 19:34:50 writeLog: Shutdown initiated: no active workers
+2026/12/10 19:34:50 writeLog: ShutdownChan return
+2026/12/10 20:12:17 TestRunId set from command line: 060048bf-558c-4882-a41a-65d00d10f667
+2026/12/10 20:12:17 Port set from command line: 49152
+2026/12/10 20:12:17 BaseURL set from command line: https://team-hh49.testit.software
+2026/12/10 20:12:17 PrivateToken set from command line: [HIDDEN]
+2026/12/10 20:12:17 writeLog: New core-service initialized
+2026/12/10 20:12:17 writeLog: New testRunContext initialized for 060048bf-558c-4882-a41a-65d00d10f667
+2026/12/10 20:12:17 writeLog: New sync-storage initialized
+2026/12/10 20:12:17 ...starting on :49152
+2026/12/10 20:12:20 Register request received
+2026/12/10 20:12:20 Request body: {"pid": "worker-13972-1796922731", "testRunId": "060048bf-558c-4882-a41a-65d00d10f667", "baseUrl": "https://team-hh49.testit.software", "privateToken": "YzN4TkRyd2JOZTJCUDFUMlVk"}
+2026/12/10 20:12:20 Before registering
+2026/12/10 20:12:20 writeLog: Current master pid: 
+2026/12/10 20:12:20 writeLog: Set current pid as master for TestRunId: worker-13972-1796922731 : 060048bf-558c-4882-a41a-65d00d10f667
+2026/12/10 20:12:20 Worker worker-13972-1796922731 registered, isMaster: true
+2026/12/10 20:12:20 Keep-alive for worker worker-13972-1796922731, testRunId 060048bf-558c-4882-a41a-65d00d10f667
+2026/12/10 20:12:20 Set worker status request received
+2026/12/10 20:12:20 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:22 writeLog: SetInProgressTestResult: 060048bf-558c-4882-a41a-65d00d10f667
+2026/12/10 20:12:22 writeLog: Connected Workers: 1
+2026/12/10 20:12:22 writeLog: Current worker status: in_progress
+2026/12/10 20:12:23 Set worker status request received
+2026/12/10 20:12:23 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:23 Set worker status request received
+2026/12/10 20:12:23 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:23 Set worker status request received
+2026/12/10 20:12:23 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:23 Set worker status request received
+2026/12/10 20:12:23 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:24 Set worker status request received
+2026/12/10 20:12:24 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:24 Set worker status request received
+2026/12/10 20:12:24 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:24 Set worker status request received
+2026/12/10 20:12:24 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:25 Set worker status request received
+2026/12/10 20:12:25 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:27 writeLog: Connected Workers: 1
+2026/12/10 20:12:27 writeLog: cleanup finished, active Workers: 1
+2026/12/10 20:12:27 writeLog: Current worker status: in_progress
+2026/12/10 20:12:27 writeLog: in_progress consecutive checks for worker worker-13972-1796922731: 1
+2026/12/10 20:12:28 Set worker status request received
+2026/12/10 20:12:28 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:29 Set worker status request received
+2026/12/10 20:12:29 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 in_progress
+2026/12/10 20:12:32 Set worker status request received
+2026/12/10 20:12:32 writeLog: Update worker status for 060048bf-558c-4882-a41a-65d00d10f667 worker-13972-1796922731 completed
+2026/12/10 20:12:32 writeLog: Connected Workers: 1
+2026/12/10 20:12:32 writeLog: Current worker status: completed
+2026/12/10 20:12:32 writeLog: All are completed
+2026/12/10 20:12:37 writeLog: Connected Workers: 1
+2026/12/10 20:12:37 writeLog: cleanup finished, active Workers: 1
+2026/12/10 20:12:37 writeLog: Current worker status: completed
+2026/12/10 20:12:37 writeLog: All are completed
+2026/12/10 20:12:37 writeLog: CheckAllProcessingTasksCompleted - true
+2026/12/10 20:12:37 writeLog: All tasks completed, closing 'in_progress' status
+2026/12/10 20:12:37 All processing tasks completed! Performing work X...
+2026/12/10 20:12:37 writeLog: All processing tasks completed! Performing work X...
+2026/12/10 20:12:37 writeLog: Work X cuts to finalize: 1
+2026/12/10 20:12:37 writeLog: Result exists!
+2026/12/10 20:12:37 writeLog: AutoTestExternalID: 74b6d98e9ea5ccfa6099eed74b6c00b4288145ea9e89c7ca405138feb6fce17b
+2026/12/10 20:12:37 writeLog: status_code: FAILED
+2026/12/10 20:12:37 writeLog: status_type: Failed
+2026/12/10 20:12:37 writeLog: Current URL: https://team-hh49.testit.software/api/v2/testResults/search
+2026/12/10 20:12:37 writeLog: foundResult: d34d123d-a62a-4a16-aaef-ab5f22a9c0ee
+2026/12/10 20:12:47 writeLog: cleanup finished, active Workers: 1
+2026/12/10 20:12:53 writeLog: Failed to send final test result via TestRuns API: failed to set auto test result for run: Post "https://team-hh49.testit.software/api/v2/testRuns/060048bf-558c-4882-a41a-65d00d10f667/testResults": read tcp 192.168.0.19:53512->87.239.106.156:443: wsarecv: An existing connection was forcibly closed by the remote host.
+2026/12/10 20:12:53 Failed to send final test result via TestRuns API: failed to set auto test result for run: Post "https://team-hh49.testit.software/api/v2/testRuns/060048bf-558c-4882-a41a-65d00d10f667/testResults": read tcp 192.168.0.19:53512->87.239.106.156:443: wsarecv: An existing connection was forcibly closed by the remote host.
+2026/12/10 20:12:53 Work X completed successfully!
+2026/12/10 20:12:53 writeLog: Connected Workers: 1
+2026/12/10 20:12:53 writeLog: X already completed
+2026/12/10 20:12:57 writeLog: Connected Workers: 1
+2026/12/10 20:12:57 Removing worker worker-13972-1796922731 after Work X for TestRunId 060048bf-558c-4882-a41a-65d00d10f667
+2026/12/10 20:12:57 writeLog: cleanup finished, active Workers: 0
+2026/12/10 20:12:57 writeLog: No active Workers, initiating shutdown
+2026/12/10 20:12:57 writeLog: X already completed
+2026/12/10 20:12:57 No active Workers, shutting down...
+2026/12/10 20:12:57 Shutdown initiated: no active workers
+2026/12/10 20:12:57 writeLog: Shutdown initiated: no active workers
+2026/12/10 20:12:57 writeLog: ShutdownChan return
+2026/12/13 11:20:38 TestRunId set from command line: cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:20:38 Port set from command line: 49152
+2026/12/13 11:20:38 BaseURL set from command line: https://team-hh49.testit.software
+2026/12/13 11:20:38 PrivateToken set from command line: [HIDDEN]
+2026/12/13 11:20:38 writeLog: New core-service initialized
+2026/12/13 11:20:38 writeLog: New testRunContext initialized for cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:20:38 writeLog: New sync-storage initialized
+2026/12/13 11:20:38 ...starting on :49152
+2026/12/13 11:20:40 Register request received
+2026/12/13 11:20:40 Request body: {"pid": "worker-1476-1797150032", "testRunId": "cfad4534-be5d-4781-9a1f-6e5dd93ca202", "baseUrl": "https://team-hh49.testit.software", "privateToken": "YzN4TkRyd2JOZTJCUDFUMlVk"}
+2026/12/13 11:20:40 Before registering
+2026/12/13 11:20:40 writeLog: Current master pid: 
+2026/12/13 11:20:40 writeLog: Set current pid as master for TestRunId: worker-1476-1797150032 : cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:20:40 Worker worker-1476-1797150032 registered, isMaster: true
+2026/12/13 11:20:40 Keep-alive for worker worker-1476-1797150032, testRunId cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:20:41 Set worker status request received
+2026/12/13 11:20:41 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:20:43 writeLog: Connected Workers: 1
+2026/12/13 11:20:43 writeLog: Current worker status: in_progress
+2026/12/13 11:20:48 writeLog: Connected Workers: 1
+2026/12/13 11:20:48 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:20:48 writeLog: Current worker status: in_progress
+2026/12/13 11:20:48 writeLog: in_progress consecutive checks for worker worker-1476-1797150032: 1
+2026/12/13 11:20:49 writeLog: SetInProgressTestResult: cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:20:50 Set worker status request received
+2026/12/13 11:20:50 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:20:53 writeLog: Connected Workers: 1
+2026/12/13 11:20:53 writeLog: Current worker status: in_progress
+2026/12/13 11:20:58 writeLog: Connected Workers: 1
+2026/12/13 11:20:58 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:20:58 writeLog: in_progress consecutive checks for worker worker-1476-1797150032: 2
+2026/12/13 11:20:58 writeLog: Current worker status: in_progress
+2026/12/13 11:21:03 writeLog: Connected Workers: 1
+2026/12/13 11:21:03 writeLog: Current worker status: in_progress
+2026/12/13 11:21:07 Set worker status request received
+2026/12/13 11:21:07 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:08 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:21:08 writeLog: Connected Workers: 1
+2026/12/13 11:21:08 writeLog: Current worker status: in_progress
+2026/12/13 11:21:08 writeLog: in_progress consecutive checks for worker worker-1476-1797150032: 3
+2026/12/13 11:21:10 Keep-alive for worker worker-1476-1797150032, testRunId cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:21:12 Set worker status request received
+2026/12/13 11:21:12 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:13 Set worker status request received
+2026/12/13 11:21:13 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:13 writeLog: Connected Workers: 1
+2026/12/13 11:21:13 writeLog: Current worker status: in_progress
+2026/12/13 11:21:18 Set worker status request received
+2026/12/13 11:21:18 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:18 Set worker status request received
+2026/12/13 11:21:18 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:18 writeLog: Connected Workers: 1
+2026/12/13 11:21:18 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:21:18 writeLog: Current worker status: in_progress
+2026/12/13 11:21:18 writeLog: in_progress consecutive checks for worker worker-1476-1797150032: 1
+2026/12/13 11:21:18 Set worker status request received
+2026/12/13 11:21:18 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:19 Set worker status request received
+2026/12/13 11:21:19 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:20 Set worker status request received
+2026/12/13 11:21:20 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:21 Set worker status request received
+2026/12/13 11:21:21 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 in_progress
+2026/12/13 11:21:23 writeLog: Connected Workers: 1
+2026/12/13 11:21:23 writeLog: Current worker status: in_progress
+2026/12/13 11:21:24 Set worker status request received
+2026/12/13 11:21:24 writeLog: Update worker status for cfad4534-be5d-4781-9a1f-6e5dd93ca202 worker-1476-1797150032 completed
+2026/12/13 11:21:28 writeLog: Connected Workers: 1
+2026/12/13 11:21:28 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:21:28 writeLog: Current worker status: completed
+2026/12/13 11:21:28 writeLog: All are completed
+2026/12/13 11:21:33 writeLog: Connected Workers: 1
+2026/12/13 11:21:33 writeLog: Current worker status: completed
+2026/12/13 11:21:33 writeLog: All are completed
+2026/12/13 11:21:33 writeLog: CheckAllProcessingTasksCompleted - true
+2026/12/13 11:21:33 writeLog: All tasks completed, closing 'in_progress' status
+2026/12/13 11:21:33 All processing tasks completed! Performing work X...
+2026/12/13 11:21:33 writeLog: All processing tasks completed! Performing work X...
+2026/12/13 11:21:33 writeLog: Work X cuts to finalize: 1
+2026/12/13 11:21:33 writeLog: Result exists!
+2026/12/13 11:21:33 writeLog: AutoTestExternalID: 74b6d98e9ea5ccfa6099eed74b6c00b4288145ea9e89c7ca405138feb6fce17b
+2026/12/13 11:21:33 writeLog: status_code: PASSED
+2026/12/13 11:21:33 writeLog: status_type: Succeeded
+2026/12/13 11:21:33 writeLog: Current URL: https://team-hh49.testit.software/api/v2/testResults/search
+2026/12/13 11:21:33 writeLog: foundResult: ea4e00f7-3377-407a-a5a8-0861b175132e
+2026/12/13 11:21:33 Work X completed successfully!
+2026/12/13 11:21:38 writeLog: Connected Workers: 1
+2026/12/13 11:21:38 Removing worker worker-1476-1797150032 after Work X for TestRunId cfad4534-be5d-4781-9a1f-6e5dd93ca202
+2026/12/13 11:21:38 writeLog: cleanup finished, active Workers: 0
+2026/12/13 11:21:38 writeLog: No active Workers, initiating shutdown
+2026/12/13 11:21:38 writeLog: X already completed
+2026/12/13 11:21:38 No active Workers, shutting down...
+2026/12/13 11:21:38 Shutdown initiated: no active workers
+2026/12/13 11:21:38 writeLog: Shutdown initiated: no active workers
+2026/12/13 11:30:02 TestRunId set from command line: ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:30:02 Port set from command line: 49152
+2026/12/13 11:30:02 BaseURL set from command line: https://team-hh49.testit.software
+2026/12/13 11:30:02 PrivateToken set from command line: [HIDDEN]
+2026/12/13 11:30:02 writeLog: New core-service initialized
+2026/12/13 11:30:02 writeLog: New testRunContext initialized for ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:30:02 writeLog: New sync-storage initialized
+2026/12/13 11:30:02 ...starting on :49152
+2026/12/13 11:30:04 Register request received
+2026/12/13 11:30:04 Request body: {"pid": "worker-6888-1797150596", "testRunId": "ba8a98b5-22a6-4745-bc04-3720a49e5d9b", "baseUrl": "https://team-hh49.testit.software", "privateToken": "YzN4TkRyd2JOZTJCUDFUMlVk"}
+2026/12/13 11:30:04 Before registering
+2026/12/13 11:30:04 writeLog: Current master pid: 
+2026/12/13 11:30:04 writeLog: Set current pid as master for TestRunId: worker-6888-1797150596 : ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:30:04 Worker worker-6888-1797150596 registered, isMaster: true
+2026/12/13 11:30:04 Keep-alive for worker worker-6888-1797150596, testRunId ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:30:05 Set worker status request received
+2026/12/13 11:30:05 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:07 writeLog: Connected Workers: 1
+2026/12/13 11:30:07 writeLog: Current worker status: in_progress
+2026/12/13 11:30:12 writeLog: Connected Workers: 1
+2026/12/13 11:30:12 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:30:12 writeLog: Current worker status: in_progress
+2026/12/13 11:30:12 writeLog: in_progress consecutive checks for worker worker-6888-1797150596: 1
+2026/12/13 11:30:12 writeLog: SetInProgressTestResult: ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:30:13 Set worker status request received
+2026/12/13 11:30:13 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:17 writeLog: Connected Workers: 1
+2026/12/13 11:30:17 writeLog: Current worker status: in_progress
+2026/12/13 11:30:22 writeLog: Connected Workers: 1
+2026/12/13 11:30:22 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:30:22 writeLog: in_progress consecutive checks for worker worker-6888-1797150596: 2
+2026/12/13 11:30:22 writeLog: Current worker status: in_progress
+2026/12/13 11:30:27 writeLog: Connected Workers: 1
+2026/12/13 11:30:27 writeLog: Current worker status: in_progress
+2026/12/13 11:30:30 Set worker status request received
+2026/12/13 11:30:30 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:32 writeLog: Connected Workers: 1
+2026/12/13 11:30:32 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:30:32 writeLog: Current worker status: in_progress
+2026/12/13 11:30:32 writeLog: in_progress consecutive checks for worker worker-6888-1797150596: 3
+2026/12/13 11:30:34 Keep-alive for worker worker-6888-1797150596, testRunId ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:30:36 Set worker status request received
+2026/12/13 11:30:36 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:36 Set worker status request received
+2026/12/13 11:30:36 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:37 writeLog: Connected Workers: 1
+2026/12/13 11:30:37 writeLog: Current worker status: in_progress
+2026/12/13 11:30:41 Set worker status request received
+2026/12/13 11:30:41 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:42 writeLog: Connected Workers: 1
+2026/12/13 11:30:42 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:30:42 writeLog: Current worker status: in_progress
+2026/12/13 11:30:42 writeLog: in_progress consecutive checks for worker worker-6888-1797150596: 1
+2026/12/13 11:30:42 Set worker status request received
+2026/12/13 11:30:42 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:42 Set worker status request received
+2026/12/13 11:30:42 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:43 Set worker status request received
+2026/12/13 11:30:43 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:44 Set worker status request received
+2026/12/13 11:30:44 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:45 Set worker status request received
+2026/12/13 11:30:45 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 in_progress
+2026/12/13 11:30:47 writeLog: Connected Workers: 1
+2026/12/13 11:30:47 writeLog: Current worker status: in_progress
+2026/12/13 11:30:48 Set worker status request received
+2026/12/13 11:30:48 writeLog: Update worker status for ba8a98b5-22a6-4745-bc04-3720a49e5d9b worker-6888-1797150596 completed
+2026/12/13 11:30:52 writeLog: cleanup finished, active Workers: 1
+2026/12/13 11:30:52 writeLog: Connected Workers: 1
+2026/12/13 11:30:52 writeLog: Current worker status: completed
+2026/12/13 11:30:52 writeLog: All are completed
+2026/12/13 11:30:57 writeLog: Connected Workers: 1
+2026/12/13 11:30:57 writeLog: Current worker status: completed
+2026/12/13 11:30:57 writeLog: All are completed
+2026/12/13 11:30:57 writeLog: CheckAllProcessingTasksCompleted - true
+2026/12/13 11:30:57 writeLog: All tasks completed, closing 'in_progress' status
+2026/12/13 11:30:57 All processing tasks completed! Performing work X...
+2026/12/13 11:30:57 writeLog: All processing tasks completed! Performing work X...
+2026/12/13 11:30:57 writeLog: Work X cuts to finalize: 1
+2026/12/13 11:30:57 writeLog: Result exists!
+2026/12/13 11:30:57 writeLog: AutoTestExternalID: 74b6d98e9ea5ccfa6099eed74b6c00b4288145ea9e89c7ca405138feb6fce17b
+2026/12/13 11:30:57 writeLog: status_code: PASSED
+2026/12/13 11:30:57 writeLog: status_type: Succeeded
+2026/12/13 11:30:57 writeLog: Current URL: https://team-hh49.testit.software/api/v2/testResults/search
+2026/12/13 11:30:57 writeLog: foundResult: a0372894-09aa-4fbd-914b-e83d3b84524f
+2026/12/13 11:30:57 Work X completed successfully!
+2026/12/13 11:31:02 writeLog: Connected Workers: 1
+2026/12/13 11:31:02 Removing worker worker-6888-1797150596 after Work X for TestRunId ba8a98b5-22a6-4745-bc04-3720a49e5d9b
+2026/12/13 11:31:02 writeLog: cleanup finished, active Workers: 0
+2026/12/13 11:31:02 writeLog: X already completed
+2026/12/13 11:31:02 writeLog: No active Workers, initiating shutdown
+2026/12/13 11:31:02 No active Workers, shutting down...
+2026/12/13 11:31:02 Shutdown initiated: no active workers
+2026/12/13 11:31:02 writeLog: Shutdown initiated: no active workers
+2026/12/13 11:31:02 writeLog: ShutdownChan return
