@@ -2,18 +2,20 @@
 venv/
 .venv/
 
-# Файлы с токенами и паролями (важно для безопасности!)
+# Файлы с токенами и паролями
 .env
 connection_config.ini
 
-# Кэш Python и Pytest
+# Служебные папки сборки, кэша и отчётов
+build/
+dist/
+*.egg-info/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+allure-results/
+allure-report/
 
 # Системные папки IDE
 .vscode/
 .idea/
-
-allure-results/
-allure-report/

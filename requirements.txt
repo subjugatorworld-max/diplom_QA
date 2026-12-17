@@ -1,0 +1,7 @@
+pytest==9.2.0
+selenium==4.27.1
+requests==2.32.3
+python-dotenv==1.0.1
+faker==40.69.0
+testit-adapter-pytest==5.2.9
+allure-pytest==2.13.5
