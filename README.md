@@ -44,11 +44,9 @@ Diplom_QA/
 
 ### 1. Клонирование и виртуальное окружение
 
-```bash
 git clone https://github.com
 cd Diplom_QA
 python -m venv .venv
-```
 
 Активация на Windows (PowerShell):
 
