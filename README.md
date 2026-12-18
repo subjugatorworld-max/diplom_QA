@@ -44,7 +44,7 @@ Diplom_QA/
 
 ### 1. Клонирование и виртуальное окружение
 
-git clone https://github.com
+git clone [https://github.com/subjugatorworld-max/diplom_QA]
 cd Diplom_QA
 python -m venv .venv
 
